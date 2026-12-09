@@ -1,6 +1,6 @@
 cask "lan-line" do
-  version "0.9.0-beta.13"
-  sha256 "09c2ba72990dd7f7d41d9f69f0007caa039ac7c877594cfbb6dd441efaf990fb"
+  version "0.9.0-beta.14"
+  sha256 "7619a65eee63a3b5286e34ad8f1ad1836ff67311566ea3aac12cc647478bf486"
 
   url "https://github.com/averywrobinson/lan-line/releases/download/v#{version}/Lan-Line-#{version}-mac.dmg"
   name "Lan-Line"
